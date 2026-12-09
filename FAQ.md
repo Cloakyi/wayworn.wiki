@@ -45,6 +45,12 @@ No. Marks also work without shaders. With shaders and Iris, glowing marks shine 
 </details>
 
 <details>
+<summary><b>The marks are hard to see by day. What can I do?</b></summary>
+<br>
+Turn on glow mode and raise <b>Glow strength</b> in the settings above 100 %. The marks then add light to the ground and stand out in daylight too. 200 % is clearly bright, 300 % almost white. Since version 1.1.0.
+</details>
+
+<details>
 <summary><b>Can I change the colours?</b></summary>
 <br>
 Yes. Edit the hex colours and names of the three profiles in <code>config/wayworn.properties</code>.

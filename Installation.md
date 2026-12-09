@@ -18,7 +18,7 @@ For glowing marks with shaders you also need [Iris](https://modrinth.com/mod/iri
 ## Steps
 
 1. Install Fabric Loader for your Minecraft version.
-2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and Wayworn from [Modrinth](https://modrinth.com/mod/wayworn), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wayworn) or the [releases](https://github.com/Cloakyi/wayworn/releases). Take the Wayworn file whose name ends with your Minecraft version, for example `wayworn-1.0.0+26.1.jar` for 26.1, 26.1.1 and 26.1.2.
+2. Download [Fabric API](https://modrinth.com/mod/fabric-api) and Wayworn from [Modrinth](https://modrinth.com/mod/wayworn), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wayworn) or the [releases](https://github.com/Cloakyi/wayworn/releases). Take the Wayworn file whose name ends with your Minecraft version, for example `wayworn-1.1.0+26.1.jar` for 26.1, 26.1.1 and 26.1.2.
 3. Put both jar files into the `mods` folder of your instance.
 4. Start the game and walk around. Recording starts right away.
 

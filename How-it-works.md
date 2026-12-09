@@ -57,10 +57,11 @@ Marks are drawn as flat squares, 0.3 blocks wide, lined up with the block grid a
 
 In glow mode the marks are drawn fully bright, whatever the light. Wayworn uses the render type that vanilla draws spider eyes with. [Iris](https://modrinth.com/mod/iris) gives that type its own program, so shader packs treat the marks as emissive and they shine like a torch.
 
-Two details:
+Details:
 
-- This type adds light instead of blending normally. The strength of a mark goes into its brightness, and the colour is lightened by a quarter towards white so even Earth stays readable.
-- The marks glow, but they do not light up the blocks around them yet.
+- The strength of a mark (its visits) and the **Glow strength** setting decide how strongly it covers the ground. The **Glow colour** setting decides how much of the profile colour stays; the rest goes towards white, like a bright light looks pale. At 75 %, the default, the colour is lightened by a quarter, so even Earth stays readable.
+- Above 100 % glow strength, Wayworn draws a second layer just under each mark with the render type vanilla uses for a charged creeper's aura. That type adds its colour to what is already on screen instead of covering it, so the mark becomes brighter than the ground under it. This is what makes marks easy to see by day. At 300 % the added light is twice the glow colour.
+- The marks glow, but they do not light up the blocks around them.
 
 <img src="https://raw.githubusercontent.com/Cloakyi/wayworn/main/docs/images/glow-night-shaders.png" width="560" alt="Glowing blue marks on dark ground at night with a shader pack">
 

@@ -28,6 +28,8 @@ Open the settings from [Mod Menu](https://modrinth.com/mod/modmenu) or with the 
 | Look | **Footprints** | Shows or hides the marks. Hidden marks are still recorded |
 | Look | **Glow** | Makes the marks shine, also in the dark and with shaders |
 | Look | **Colour** | Picks the colour profile |
+| Look | **Glow strength** | How strongly the marks shine in glow mode, 10 to 300 %. Low values are a faint shimmer; over 100 % the marks add light, so they stand out by day too |
+| Look | **Glow colour** | How much of the profile colour the glow keeps, 0 to 100 %. Less turns it toward white light |
 | Look | **Distance** | How far away marks are drawn: 32, 64, 96, 128, 192 or 256 blocks. Less is faster |
 | Memory | **Recording** | Off keeps the old marks but adds no new ones |
 | Memory | **Forget this place** | Deletes all marks in the current world and dimension, after a confirmation. This can't be undone |
@@ -55,6 +57,8 @@ glowing=false
 recording=true
 profile=0
 radius=64
+glow.strength=100
+glow.colour=75
 profile1.name=Earth
 profile1.color=#3A2614
 profile2.name=Ice
@@ -65,6 +69,7 @@ profile3.color=#FF8A2A
 
 - `profile` is the current profile, counted from 0.
 - Colours are hex, with or without the `#`. A colour that can't be read is ignored.
+- `glow.strength` is 10 to 300, `glow.colour` 0 (white) to 100 (pure colour). The glow settings are greyed out while glow mode is off.
 - `radius` is in blocks. A value that is not one of the choices snaps to the closest one.
 
 Close the game before you edit the file, because changes in game overwrite it.
